@@ -1,7 +1,7 @@
 # The god-server runner image: GitHub's official runner image plus the GitHub CLI.
 # Built only by .github/workflows/build.yml on GitHub's machines (god-server §5.4: no builds on the server).
 # Dependabot moves the FROM line (tag and digest together).
-FROM ghcr.io/actions/actions-runner:2.338.2@sha256:759a1d94a15b05941aba5196974ff43fe15b4cbba29b694b35cbc32a1166b232
+FROM ghcr.io/actions/actions-runner:2.339.1@sha256:c42d2486c3e48af611257202bf1616cceaa916d5b56d5a1c84a5a138d206e84f
 
 # GitHub CLI: a pinned release, checked against its published SHA-256 (gh_<v>_checksums.txt).
 # To move it: change both lines, from https://github.com/cli/cli/releases.
